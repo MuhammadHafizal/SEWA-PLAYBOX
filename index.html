@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sewa PlayBox Aceh Utara</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+        scroll-behavior: smooth;
+      }
+      body {
+        background: #050505;
+        color: #fff;
+      }
+      header {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        padding: 20px 7%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: rgba(0, 0, 0, 0.92);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        z-index: 999;
+      }
+      .logo {
+        font-size: 2rem;
+        font-weight: 800;
+      }
+      .logo span {
+        color: #f2b705;
+      }
+      nav a {
+        color: #fff;
+        text-decoration: none;
+        margin: 0 18px;
+        font-weight: 500;
+      }
+      .cta {
+        background: #f2b705;
+        color: #000;
+        padding: 12px 24px;
+        border-radius: 40px;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .hero {
+        min-height: 100vh;
+        padding: 140px 7% 80px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.85)),
+          url("https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=1400&q=80")
+            center/cover;
+      }
+      .hero-content {
+        max-width: 900px;
+      }
+      .tag {
+        display: inline-block;
+        border: 1px solid #f2b705;
+        color: #f2b705;
+        padding: 8px 20px;
+        border-radius: 30px;
+        margin-bottom: 20px;
+        font-weight: 600;
+      }
+      .hero h1 {
+        font-size: 4.2rem;
+        line-height: 1.1;
+        margin-bottom: 20px;
+      }
+      .hero h1 span {
+        color: #f2b705;
+      }
+      .hero p {
+        font-size: 1.25rem;
+        line-height: 1.8;
+        opacity: 0.9;
+        margin-bottom: 35px;
+      }
+      .btns a {
+        display: inline-block;
+        margin: 10px;
+        padding: 16px 34px;
+        border-radius: 40px;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .primary {
+        background: #f2b705;
+        color: #000;
+      }
+      .secondary {
+        border: 2px solid #fff;
+        color: #fff;
+      }
+      section {
+        padding: 90px 7%;
+      }
+      .title {
+        text-align: center;
+        font-size: 2.4rem;
+        margin-bottom: 45px;
+      }
+      .title span {
+        color: #f2b705;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 28px;
+      }
+      .card {
+        background: #111;
+        padding: 28px;
+        border-radius: 24px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+        text-align: center;
+      }
+      .card h3 {
+        margin: 18px 0;
+        color: #f2b705;
+      }
+      .price {
+        font-size: 2rem;
+        font-weight: 800;
+        margin: 12px 0;
+      }
+      .about {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: center;
+      }
+      .about img {
+        width: 100%;
+        border-radius: 24px;
+      }
+      footer {
+        text-align: center;
+        padding: 30px;
+        background: #0a0a0a;
+        color: #bbb;
+      }
+      @media (max-width: 900px) {
+        nav {
+          display: none;
+        }
+        .hero h1 {
+          font-size: 2.8rem;
+        }
+        .about {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">SEWA PLAYBOX <span>ACEH UTARA</span></div>
+      <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#harga">Unit & Harga</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <a href="#kontak" class="cta">Sewa Sekarang</a>
+    </header>
+
+    <section class="hero" id="beranda">
+      <div class="hero-content">
+        <div class="tag">MELAYANI SELURUH ACEH UTARA</div>
+        <h1>SEWA <span>PLAYBOX</span><br />Harian & Mingguan</h1>
+        <p>
+          Nikmati hiburan terbaik dengan layanan sewa PlayBox lengkap di Aceh
+          Utara. Unit bersih, game terbaru, kualitas HD, dan layanan antar
+          jemput langsung ke lokasi Anda.
+        </p>
+        <div class="btns">
+          <a href="#harga" class="primary">Lihat Harga</a>
+          <a href="#kontak" class="secondary">Hubungi Admin</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="harga">
+      <h2 class="title">Paket <span>Sewa</span></h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Paket 1 Hari</h3>
+          <div class="price">Rp80.000</div>
+          <p>PlayBox + 2 Stick + 20 Game populer + HDMI</p>
+        </div>
+        <div class="card">
+          <h3>Paket 3 Hari</h3>
+          <div class="price">Rp200.000</div>
+          <p>Hemat lebih murah dengan bonus game tambahan.</p>
+        </div>
+        <div class="card">
+          <h3>Paket Mingguan</h3>
+          <div class="price">Rp400.000</div>
+          <p>Cocok untuk acara keluarga dan liburan panjang.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fitur">
+      <div class="about">
+        <img
+          src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=1200&q=80"
+          alt="Playbox"
+        />
+        <div>
+          <h2 class="title" style="text-align: left">
+            Kenapa Pilih <span>Kami</span>
+          </h2>
+          <p style="line-height: 1.9; font-size: 1.05rem">
+            Kami menyediakan unit PlayBox dengan performa stabil, koleksi game
+            terbaru, dan kualitas visual jernih. Semua perangkat dicek sebelum
+            dikirim agar pelanggan mendapatkan pengalaman bermain terbaik.
+            Layanan cepat dan ramah menjadi prioritas utama kami.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer id="kontak">
+      <p>© 2026 Sewa PlayBox Aceh Utara</p>
+      <p>WhatsApp: 08xx-xxxx-xxxx | Email: admin@playboxacehutara.com</p>
+    </footer>
+  </body>
+</html>
